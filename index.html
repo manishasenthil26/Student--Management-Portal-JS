@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Management Portal</h1>
+        <p>Manage Student Details Easily</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#addStudent">Add Student</a>
+        <a href="#studentList">Student List</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to Student Management Portal</h2>
+            <p>This portal helps to add, edit, delete and manage student records.</p>
+        </section>
+
+        <section id="addStudent">
+            <h2>Student Registration</h2>
+
+            <form id="studentForm">
+
+                <input type="text" id="name"
+                    placeholder="Student Name" required>
+
+                <input type="text" id="regno"
+                    placeholder="Register Number" required>
+
+                <input type="email" id="email"
+                    placeholder="Email Address" required>
+
+                <input type="text" id="department"
+                    placeholder="Department" required>
+
+                <button type="submit">Add Student</button>
+
+            </form>
+        </section>
+
+        <section id="studentList">
+            <h2>Student Details</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Register Number</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable">
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Student Management Portal | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
