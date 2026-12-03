@@ -169,3 +169,37 @@ function deleteStudent(index) {
 
 // Display saved students when page opens
 displayStudents();
+
+// Fetch Student Details from JSON file
+
+document.getElementById("loadJson")
+.addEventListener("click", async function () {
+
+    try {
+
+        const response = await fetch("students.json");
+
+        if (!response.ok) {
+            throw new Error("Unable to fetch student data");
+        }
+
+        const data = await response.json();
+
+        students = data;
+
+        saveStudents();
+        displayStudents();
+
+        document.getElementById("message").textContent =
+            "Student Data Loaded Successfully!";
+
+    } catch (error) {
+
+        document.getElementById("message").textContent =
+            error.message;
+
+    }
+
+});
+
+
