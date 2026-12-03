@@ -1,0 +1,27 @@
+
+[
+    {
+        "name": "Arun Kumar",
+        "regno": "101",
+        "email": "arun@gmail.com",
+        "department": "Information Technology"
+    },
+    {
+        "name": "Priya",
+        "regno": "102",
+        "email": "priya@gmail.com",
+        "department": "Computer Science"
+    },
+    {
+        "name": "Rahul",
+        "regno": "103",
+        "email": "rahul@gmail.com",
+        "department": "Electronics"
+    },
+    {
+        "name": "Divya",
+        "regno": "104",
+        "email": "divya@gmail.com",
+        "department": "Information Technology"
+    }
+]
